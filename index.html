@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uma Surpresa Para Você 💖</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Tela de Senha -->
+    <div id="login">
+        <div class="login-box">
+            <h2>🔒 Digite a senha</h2>
+            <input type="password" id="senha" placeholder="  Uma série que gostamos... 💕">
+            <button onclick="verificarSenha()">Entrar</button>
+            <p id="erro"></p>
+        </div>
+    </div>
+
+    <!-- Carta -->
+    <div id="conteudo" class="hidden">
+        <div class="carta">
+            <h1>Para o Amor da Minha Vida 🌙💖</h1>
+
+            <p>
+                Desde que você apareceu na minha vida,
+                meus dias ficaram mais leves,
+                meus sorrisos mais sinceros
+                e meu coração mais completo.
+            </p>
+
+            <div class="fotos">
+                <img src="img/nos.jpeg">
+                <img src="img/amor.jpeg">
+            </div>
+
+            <p>
+                Você é meu lugar favorito.
+                Meu abraço preferido.
+                Minha pessoa.
+            </p>
+
+            <button onclick="mostrarMensagem()">Clique aqui 💌</button>
+            <p id="surpresa"></p>
+        </div>
+    </div>
+
+    <div id="coracoes"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
